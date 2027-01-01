@@ -1,0 +1,4 @@
+# go2rtc is shipped as its authors release it.
+fieldcheck: statically-linked-binary [usr/lib/fieldcheck/go2rtc]
+# The section M5Stack's launcher uses for its apps.
+fieldcheck: unknown-section APPLaunch

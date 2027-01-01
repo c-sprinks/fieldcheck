@@ -1,0 +1,38 @@
+Source: fieldcheck
+Section: APPLaunch
+Priority: optional
+Maintainer: Chris Sprinkles <c-sprinks@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), curl
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+
+Package: fieldcheck
+Architecture: arm64
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+         arp-scan,
+         ca-certificates,
+         curl,
+         dnsmasq-base,
+         ethtool,
+         fonts-firacode,
+         iproute2,
+         iputils-ping,
+         libcap2-bin,
+         network-manager,
+         nmap,
+         openssl,
+         polkitd,
+         procps,
+         python3 (>= 3.13),
+         python3-libgpiod,
+         python3-numpy,
+         python3-pil,
+         python3-segno,
+         python3-serial,
+         tcpdump
+Description: network, camera and card tester for the CardputerZero
+ Field Check is a pocket tester for access control, camera and network
+ technicians. It tells whether a network port is live and what is on it,
+ shows live camera video on a phone, and reads, tests and copies access
+ cards. The card part needs a Proxmark3 and its proxmark3 program.

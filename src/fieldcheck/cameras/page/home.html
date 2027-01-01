@@ -1,0 +1,37 @@
+<div class="lost" id="lost" hidden>Lost the Zero. Trying again...</div>
+<div class="top">
+  <h1 id="name">Cameras</h1>
+  <span id="ip"></span>
+</div>
+<div id="both" hidden>
+  <div id="see">
+    <video id="v" muted playsinline></video>
+    <div id="tag">starting</div>
+  </div>
+  <dl class="card" id="info"></dl>
+</div>
+<div class="card big" id="say">...</div>
+<div id="grid" hidden></div>
+<form class="card f" id="form" autocomplete="off" hidden>
+  <label for="u">Camera's user name</label>
+  <input id="u" type="text" autocapitalize="none" autocorrect="off" spellcheck="false">
+  <label for="p">Camera's password</label>
+  <input id="p" type="password" autocomplete="off">
+  <label class="show"><input id="eye" type="checkbox">Show it</label>
+  <label class="show" id="allrow" hidden>
+    <input id="all" type="checkbox">Then try it once on every camera here
+  </label>
+  <label class="show" id="clearrow" hidden>
+    <input id="clear" type="checkbox">Send it unencrypted: others on this network could read it
+  </label>
+  <button id="go">Open camera</button>
+  <button type="button" class="dull" id="def" hidden>Fill in maker default</button>
+  <p class="bad" id="no"></p>
+</form>
+<button class="dull" id="back" hidden>All cameras</button>
+<button class="dull" id="forget" hidden>Use a different login</button>
+<button class="dull" id="again" hidden>Look for more cameras</button>
+<p class="foot" id="foot"></p>
+<script>
+{{script}}
+</script>

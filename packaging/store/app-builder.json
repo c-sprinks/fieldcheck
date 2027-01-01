@@ -1,0 +1,37 @@
+{
+  "package_name": "fieldcheck",
+  "version": "0.7.0~beta1",
+  "app_name": "Field Check",
+  "bin_name": "fieldcheck",
+  "description": "Field Check - network, camera and card tester",
+  "store": {
+    "summary": "Test network ports, see cameras live on your phone, check access cards",
+    "description": "For access control, camera and network technicians.\n\nNetwork: is this port live, which switch and port is it, what is on the wire, and what address did that device come up on. It searches gently, about 10 requests a second. On a network that gives out addresses it stays in that network; otherwise it looks through the usual factory address ranges.\n\nCameras: finds the cameras and plays live video in your phone's browser. Scan the code on the screen. You type the camera's login; it is never saved and never guessed.\n\nCards: reads badges, tests readers and copies cards. Needs a Proxmark3 on USB and its own proxmark3 program, which this package does not include.",
+    "categories": [
+      "System Tools",
+      "Security"
+    ],
+    "screenshots": [
+      "screenshots/1-home.png",
+      "screenshots/2-network.png",
+      "screenshots/3-cameras.png",
+      "screenshots/4-cards.png"
+    ],
+    "icon": "icon.png",
+    "license": "GPL-3.0-only",
+    "author": {
+      "github": "c-sprinks",
+      "display_name": "Chris Sprinkles"
+    },
+    "share_code": "FCHK",
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": true,
+      "additional_hardware": true,
+      "background_service": false,
+      "external_display": false
+    }
+  }
+}

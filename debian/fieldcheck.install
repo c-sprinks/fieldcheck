@@ -1,0 +1,8 @@
+build/fieldcheck usr/bin
+build/go2rtc usr/lib/fieldcheck
+build/start usr/lib/fieldcheck
+packaging/60-fieldcheck.rules usr/share/polkit-1/rules.d
+packaging/fieldcheck.desktop usr/share/APPLaunch/applications
+packaging/fieldcheck.png usr/share/APPLaunch/share/images
+src/__main__.py usr/share/fieldcheck
+src/fieldcheck usr/share/fieldcheck

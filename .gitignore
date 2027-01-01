@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+/build/
+*.deb
+debian/.debhelper/
+debian/files
+debian/fieldcheck/
+debian/*.substvars
+debian/*.debhelper*
+debian/debhelper-build-stamp

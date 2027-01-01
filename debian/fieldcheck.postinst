@@ -1,0 +1,12 @@
+#!/bin/sh
+set -e
+
+if [ "$1" = configure ]; then
+    start=/usr/lib/fieldcheck/start
+    chown root:netdev "$start"
+    chmod 750 "$start"
+    setcap cap_net_raw,cap_net_admin,cap_net_bind_service=p "$start"
+    py3compile -p fieldcheck /usr/share/fieldcheck || true
+fi
+
+#DEBHELPER#

@@ -1,0 +1,7 @@
+<h1>Field Check</h1>
+<p>Type the PIN on the Zero's screen, or scan its QR code.</p>
+<form method="post" action="/pin">
+  <input name="pin" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" autofocus aria-label="PIN">
+  <button>Open</button>
+</form>
+<p class="bad problem">{{problem}}</p>

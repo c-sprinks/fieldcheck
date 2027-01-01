@@ -1,0 +1,236 @@
+[hidden] {
+  display: none !important;
+}
+
+main {
+  max-width: 900px;
+  padding: 14px 12px;
+}
+
+button:disabled {
+  opacity: .5;
+}
+
+.card {
+  background: #1c222c;
+  border-radius: 14px;
+  padding: 4px 16px;
+}
+
+.lost {
+  background: #5a2323;
+  border-radius: 12px;
+  padding: 13px 16px;
+  margin-bottom: 16px;
+}
+
+.dull {
+  background: #2c3442;
+  font-size: 16px;
+  padding: 12px;
+}
+
+.big {
+  padding: 44px 14px;
+  text-align: center;
+  color: #a4acb8;
+}
+
+.foot {
+  margin: 14px 4px 0;
+  font-size: 14px;
+}
+
+/* The heading: the camera's name and address */
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 4px 12px;
+}
+
+.top h1 {
+  font-size: 20px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.top span {
+  color: #a4acb8;
+  white-space: nowrap;
+}
+
+/* The video, with the camera's facts below or beside it */
+
+#see {
+  position: relative;
+  background: #000;
+  border-radius: 14px;
+  overflow: hidden;
+  min-height: 180px;
+}
+
+#v {
+  width: 100%;
+  max-height: 78vh;
+  display: block;
+}
+
+#tag {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  background: #000a;
+  border-radius: 8px;
+  padding: 3px 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#info {
+  padding: 4px 16px;
+  margin-top: 12px;
+}
+
+#info div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 0;
+  border-top: 1px solid #2c3442;
+}
+
+#info div:first-child {
+  border: 0;
+}
+
+#info dt {
+  color: #a4acb8;
+}
+
+#info dd {
+  margin: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+
+#info small {
+  display: block;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.right {
+  color: #4ac26b;
+}
+
+.off {
+  color: #f2b13c;
+}
+
+@media (min-width: 640px) {
+  #both {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 250px;
+    gap: 12px;
+    align-items: start;
+  }
+
+  #info {
+    margin: 0;
+  }
+}
+
+/* The grid of cameras */
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 10px;
+}
+
+#grid button {
+  margin: 0;
+  padding: 0;
+  background: #1c222b;
+  text-align: left;
+  overflow: hidden;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 12px;
+  color: #e1e4e8;
+}
+
+#grid i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4/3;
+  background: #0b0e12 center/cover no-repeat;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  color: #a4acb8;
+  padding: 10px;
+  text-align: center;
+}
+
+#grid .no {
+  color: #ff8a8a;
+}
+
+#grid b {
+  display: block;
+  padding: 8px 10px 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#grid span {
+  display: block;
+  padding: 0 10px 9px;
+  color: #a4acb8;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+/* The camera's login form */
+
+#form {
+  padding: 6px 16px 16px;
+}
+
+#no {
+  margin: 14px 0 0;
+}
+
+.f label {
+  display: block;
+  margin: 12px 0 4px;
+  color: #a4acb8;
+}
+
+.f input[type=text],
+.f input[type=password] {
+  font: 500 19px system-ui;
+  letter-spacing: 0;
+  text-align: left;
+  padding: 12px;
+}
+
+.f .show {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+  color: #e1e4e8;
+}
+
+.f .show input {
+  width: 22px;
+  height: 22px;
+}

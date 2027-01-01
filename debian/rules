@@ -1,0 +1,24 @@
+#!/usr/bin/make -f
+include /usr/share/dpkg/buildtools.mk
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+include /usr/share/dpkg/buildflags.mk
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	packaging/fetch-go2rtc.sh build/go2rtc
+	$(CC) $(CPPFLAGS) $(CFLAGS) -Wall -Wextra -Werror $(LDFLAGS) -o build/start starter/starter.c
+	install -m 755 packaging/fieldcheck.sh build/fieldcheck
+
+override_dh_auto_clean:
+	rm -f build/start build/fieldcheck
+
+override_dh_auto_test:
+
+override_dh_dwz:
+	dh_dwz -X go2rtc
+
+override_dh_strip:
+	dh_strip -X go2rtc

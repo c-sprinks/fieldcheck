@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container: debian:trixie-slim
+    steps:
+      - run: |
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git iproute2 procps python3-pytest \
+            python3-libgpiod python3-numpy python3-pil python3-segno python3-serial fonts-firacode
+      - uses: actions/checkout@v4
+      - run: python3 -m pytest
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/ruff-action@v3
+        with:
+          args: check
+      - run: ruff format --check
+
+  package:
+    runs-on: ubuntu-24.04-arm
+    container: debian:trixie-slim
+    steps:
+      - run: |
+          apt-get update
+          apt-get install -y --no-install-recommends build-essential ca-certificates curl debhelper lintian
+      - uses: actions/checkout@v4
+      - run: dpkg-buildpackage -b -us -uc
+      - run: lintian --allow-root ../fieldcheck_*.changes

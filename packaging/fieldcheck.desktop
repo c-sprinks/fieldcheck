@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Field Check
+Exec=/usr/bin/fieldcheck
+Terminal=false
+Icon=share/images/fieldcheck.png
+Type=Application

@@ -1,0 +1,10 @@
+// Field Check sets up the wired port and joins a saved Wi-Fi network through NetworkManager. The launcher starts it
+// outside of a login session, where NetworkManager would ask for a password that nobody can type.
+// Group netdev is also who may run /usr/lib/fieldcheck/start.
+polkit.addRule(function(action, subject) {
+    if ((action.id == "org.freedesktop.NetworkManager.settings.modify.system" ||
+         action.id == "org.freedesktop.NetworkManager.network-control") &&
+        subject.isInGroup("netdev")) {
+        return polkit.Result.YES;
+    }
+});
